@@ -1,0 +1,74 @@
+ body {
+      font-family: Arial, sans-serif;
+      background: url('images/jungle.jpg') no-repeat center center/cover;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+    }
+    #gameBox {
+      background: rgba(0, 0, 0, 0.7);
+      padding: 20px;
+      border-radius: 15px;
+      text-align: center;
+      width: 600px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    }
+    #story {
+      font-size: 20px;
+      margin-bottom: 15px;
+    }
+    .option-btn {
+      margin: 10px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      background: #00bcd4;
+      color: #fff;
+      font-size: 16px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: 0.3s;
+    }
+    .option-btn:hover {
+      background: #008c9e;
+      transform: scale(1.05);
+    }
+    .option-box {
+      display: inline-block;
+      margin: 10px;
+      text-align: center;
+    }
+    .option-box img {
+      width: 200px;
+      height: 150px;
+      border-radius: 12px;
+      display: block;
+      margin-bottom: 8px;
+    }
+    #imageBox img {
+      max-width: 100%;
+      border-radius: 12px;
+      margin-bottom: 15px;
+    }
+    #choices {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      margin-top: 20px;
+    }
+    #choices button {
+      display: block;
+      margin-top: 10px;
+    }
+    #choices img {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
